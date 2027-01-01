@@ -24,6 +24,12 @@ A logical Hadamard turns each block into a count step of k. Reading the nearest 
 
 This is a binary GHZ sign experiment with a calibrated phase convention and one noisy count. The exact curve concerns independent blocks and N divisible by k. Overlapping nearest-neighbor circuits have an order bound.
 
+## When the phase standard is also noisy
+
+[GHZ-Reference-Loss](https://github.com/GoGoKo699/GHZ-Reference-Loss) gives the maximum visibility R with lossy local references. Even when a reference entangles different readout blocks, **one blurred count retains a fraction V(σ/k) of R in the many-block limit**. At σ = k/2 this fraction is about 37.08%. The bound tracks the fraction even as R tends to zero.
+
+[Joint theorem and proof](science/distributed.md) · [Two-station check](verification/README.md#two-stations)
+
 ## Reproduce the examples
 
 Run `python3 verification/check.py` from the repository root. The [verification guide](verification/README.md) gives the expected values and the limits of the finite tests.

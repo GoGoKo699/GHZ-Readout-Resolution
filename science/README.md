@@ -34,3 +34,7 @@ The limit at s = 0 is one. If σ/k diverges, visibility tends to zero. The corre
 A larger sample of spins gives more possible counts. It does not help one preserve a GHZ sign against arbitrarily coarse detection at fixed block size. What matters is the count spacing available to each block.
 
 The [attaining experiment](parity.md) turns the sign into parity with spacing k. The [converse](bandwidth.md) combines a spectral gap in the interference with an exact result on Gaussian approximation. The [circuit extension](depth.md) bounds overlapping nearest-neighbor layers separately.
+
+## If the phase standard must be supplied
+
+[Distributed references and a blurred count](distributed.md) charges the entangled reference explicitly. In this variant the phase average leaves an operator on the surviving modes, and the detector sees only the sum of neutral output bits.
