@@ -1,0 +1,14 @@
+# Can a blurred spin count read a GHZ sign?
+
+**The relevant scale is the number of spins that cooperate before readout.** A detector reports one total count with independent Gaussian blur σ. An arbitrary quantum channel can act in each disjoint block of at most k spins before the count.
+
+- Start with [the main result](README.md) for scale and interpretation.
+- Use [the experiment and theorem](science/README.md) for precise assumptions.
+- [How to amplify parity before counting](science/parity.md)
+- [Uniform interference bound and the sharp Gaussian constant](science/bandwidth.md)
+- [The nearest-neighbor circuit variant](science/depth.md)
+- [Learning guide](learning/README.md) and [milestones](learning/milestones.md) connect the worked example to the proof.
+- [Sources](references/README.md) compare models and identify imported results.
+- [Verification](verification/README.md) lists deterministic checks. Use [the code](verification/check.py) to rerun them.
+
+This is a binary GHZ sign experiment with a calibrated phase convention and one noisy count. The exact curve concerns independent blocks and N divisible by k. Overlapping nearest-neighbor circuits have an order bound.
