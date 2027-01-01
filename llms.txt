@@ -12,3 +12,5 @@
 - [Verification](verification/README.md) lists deterministic checks. Use [the code](verification/check.py) to rerun them.
 
 This is a binary GHZ sign experiment with a calibrated phase convention and one noisy count. The exact curve concerns independent blocks and N divisible by k. Overlapping nearest-neighbor circuits have an order bound.
+
+For a supplied lossy phase standard use [the joint theorem](science/distributed.md). Reference groups may cross readout blocks. The only report is the Gaussian-blurred sum of neutral bits. The retained fraction has a sharp limit even when the reference visibility tends to zero.

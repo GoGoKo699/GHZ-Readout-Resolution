@@ -42,4 +42,4 @@ The first 10 milestones build the concepts needed to state the experiment. The n
 | M27 | What changes when gates overlap? | Find the support of one evolved input projector on a line. | M26 | [Depth](../science/depth.md) |
 | M28 | How do multiple sites constrain interference? | Select disjoint backward cones and factor their joint zero probability. | M27 | [Depth](../science/depth.md) |
 | M29 | How much depth realizes a count step? | Decode, rotate and re-encode contiguous groups with controlled additions. | M28 | [Depth](../science/depth.md) |
-| M30 | What is exact and what is an order law? | Separate the block contrast curve from nearest-neighbor depth bounds. | M29 | [Experiment and theorem](../science/README.md) |
+| M30 | What survives when the phase standard is imperfect? | Divide the interference measure by the reference visibility before applying M20–M26. Identify why this gives a sharp limit for blocks while M27–M29 give a depth scale on a line. | M29 | [Distributed readout](../science/distributed.md) |

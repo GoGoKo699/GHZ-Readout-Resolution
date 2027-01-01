@@ -24,3 +24,7 @@ Emanuel Carneiro, Friedrich Littmann, Jeffrey D. Vaaler (2010). Theorem 1 and it
 [Collective-Spin-Readout](https://github.com/GoGoKo699/Collective-Spin-Readout/blob/a34e52eff937644ce353ff05742c0b001ad824ae/science/README.md) — Separately resolves a full basis word nondestructively using several controlled optical modes. Here only one smeared number reaches the observer.
 
 These comparisons concern the cited models and results. The selection is not a comprehensive priority survey.
+
+## The joint measurement
+
+[Bartlett, Rudolph and Spekkens, Reference frames, superselection rules, and quantum information](https://arxiv.org/pdf/quant-ph/0610030), arXiv v3, §§II.B and IV.A.1, explains why a joint signal and reference can carry relative phase after averaging. The [distributed count theorem](../science/distributed.md) combines the [hard-cap reference result](https://github.com/GoGoKo699/GHZ-Reference-Loss/blob/41e7d18491e4c66bcd329531544c69d56e2db64a/science/result.md) with the operator form of the bandwidth argument here.

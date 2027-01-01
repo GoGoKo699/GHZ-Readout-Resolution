@@ -21,3 +21,11 @@ Use [M01–M10](milestones.md#background) to reconstruct the assumptions. Then f
 - [The nearest-neighbor circuit variant](../science/depth.md)
 
 This is a binary GHZ sign experiment with a calibrated phase convention and one noisy count. The exact curve concerns independent blocks and N divisible by k. Overlapping nearest-neighbor circuits have an order bound.
+
+## Reading a sign without a shared phase
+
+Read Bartlett, Rudolph and Spekkens, [Reference frames, superselection rules, and quantum information](https://arxiv.org/pdf/quant-ph/0610030), arXiv v3, §II.B, Eq. (2.9), and §IV.A.1, Eqs. (4.3–4.4). Check which of the two matrix elements between |0,0⟩ and |1,0⟩ or between |0,1⟩ and |1,0⟩ survives averaging a common phase. Only the second connects equal total charges.
+
+Repeat that comparison at every site. The surviving shift X can link different blocks. In [M30](milestones.md#the-argument), replace the two state vectors in the chord bound by isometries on the reference space. They are orthogonal because the two signal words are. Their common contraction bounds the observable fraction of ‖X‖₁ even when no block has a useful phase reference on its own.
+
+[Read the proof](../science/distributed.md) · [Test the two-site prediction](../verification/README.md#two-stations)
